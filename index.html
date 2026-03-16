@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Havalı Buton</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#000000,#1a1a1a,#000000);
+    font-family:Arial;
+}
+
+button{
+    padding:25px 60px;
+    font-size:28px;
+    border:none;
+    border-radius:15px;
+    color:white;
+    background:linear-gradient(45deg,#ff0000,#ff7300);
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 0 20px red;
+}
+
+button:hover{
+    transform:scale(1.15);
+    box-shadow:0 0 40px red;
+}
+</style>
+
+</head>
+
+<body>
+
+<button onclick="git()">🚀 Videoya Git</button>
+
+<script>
+function git(){
+window.location.href="https://www.youtube.com/watch?v=8Jp3ADSkucI";
+}
+</script>
+
+</body>
+</html>
